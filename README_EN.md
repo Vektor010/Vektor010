@@ -42,4 +42,10 @@ Low-latency Windows 10/11 tuning tools, GPU/CPU telemetry presets, audio drivers
   <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=BD00FF" alt="Steam">
 </a>
 
+<br/>
+
+<a href="style/README.md">
+  <img src="https://img.shields.io/badge/🎨_Vektor010_Brand_Style-AI_Prompts_%26_GIF_Guide-050510?style=flat-square&logo=markdown&logoColor=00F0FF" alt="Vektor010 Brand Style & AI Prompts">
+</a>
+
 </div>
