@@ -92,7 +92,7 @@
 <br/><br/>
 
 <a href="https://t.me/nexcorepc/">
-  <img src="https://img.shields.io/badge/Telegram-NexCore_PC_%7C_@nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram">
+  <img src="https://img.shields.io/badge/Telegram-%40nexcorepc-000000?style=for-the-badge&logo=telegram&logoColor=00F5FF" alt="Telegram">
 </a>
 <a href="https://www.youtube.com/@Skylake159/videos">
   <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF00E5" alt="YouTube">

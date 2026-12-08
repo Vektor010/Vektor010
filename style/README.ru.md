@@ -58,7 +58,8 @@
 
 4. ТЕГИ И ПРОМО В КОНЦЕ:
    - После создания или обновления репо обязательно предложи 8–15 точных GitHub Topics (`kebab-case`) для блока *About -> Topics*.
-   - В самом конце каждого `README.md` и `README.ru.md` размещай центрированный промо-блок групп и соцсетей `NexCore PC / Vektor010` (`Telegram @nexcorepc`, `YouTube @Skylake159`, `Steam 159rus`, `GitHub Vektor010`).
+   - В самом конце каждого `README.md` и `README.ru.md` размещай центрированный промо-блок групп и соцсетей `NexCore PC / Vektor010` (`Telegram @nexcorepc` -> `https://t.me/nexcorepc/`, `YouTube @Skylake159`, `Steam 159rus`, `GitHub Vektor010`).
+   - На каждом бейдже соцсети пиши строго ОДНО короткое имя/хэндл (например `@nexcorepc` — ЗАПРЕЩЕНО дублировать `NexCore PC | @nexcorepc` в одном бейдже).
 ```
 
 ---
@@ -188,7 +189,7 @@ ffmpeg -i input.mp4 -vf "fps=20,scale=900:-1:flags=lanczos,split[s0][s1];[s0]pal
 
 > Подписывайтесь, чтобы не пропускать новые утилиты, гайды, конфиги и обновления:
 
-[![Telegram](https://img.shields.io/badge/Telegram-NexCore_PC_%7C_%40nexcorepc-050814?style=for-the-badge&logo=telegram&logoColor=00F5FF)](https://t.me/nexcorepc/)
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-050814?style=for-the-badge&logo=telegram&logoColor=00F5FF)](https://t.me/nexcorepc/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40Skylake159-050814?style=for-the-badge&logo=youtube&logoColor=FF00E5)](https://www.youtube.com/@Skylake159/videos)
 [![Steam](https://img.shields.io/badge/Steam-159rus-050814?style=for-the-badge&logo=steam&logoColor=BD00FF)](https://steamcommunity.com/id/159rus/)
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-050814?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/Vektor010)

@@ -58,7 +58,8 @@ Strictly follow every rule below:
 
 4. GITHUB TAGS (TOPICS) & SOCIAL PROMO FOOTER:
    - Always output 8–15 precise lowercase `kebab-case` GitHub Topics for *About -> Topics*.
-   - Always finish both `README.md` and `README.ru.md` with the centered Vektor010 / NexCore PC community & socials block (`GitHub`, `Telegram @nexcorepc`, `YouTube @Skylake159`, `Steam`).
+   - Always finish both `README.md` and `README.ru.md` with the centered Vektor010 / NexCore PC community & socials block (`GitHub Vektor010`, `Telegram @nexcorepc` -> `https://t.me/nexcorepc/`, `YouTube @Skylake159`, `Steam 159rus`).
+   - Keep each social badge strictly single-label (e.g., `@nexcorepc` — NEVER duplicate `NexCore PC | @nexcorepc` inside one badge).
 ```
 
 ---
@@ -190,7 +191,7 @@ Every repository should have **8–15 `kebab-case` topics** in GitHub **About �
 
 > Follow releases, optimization tools, configs, videos, and community updates:
 
-[![Telegram](https://img.shields.io/badge/Telegram-NexCore_PC_%7C_%40nexcorepc-050814?style=for-the-badge&logo=telegram&logoColor=00F5FF)](https://t.me/nexcorepc/)
+[![Telegram](https://img.shields.io/badge/Telegram-%40nexcorepc-050814?style=for-the-badge&logo=telegram&logoColor=00F5FF)](https://t.me/nexcorepc/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40Skylake159-050814?style=for-the-badge&logo=youtube&logoColor=FF00E5)](https://www.youtube.com/@Skylake159/videos)
 [![Steam](https://img.shields.io/badge/Steam-159rus-050814?style=for-the-badge&logo=steam&logoColor=BD00FF)](https://steamcommunity.com/id/159rus/)
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-050814?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/Vektor010)
